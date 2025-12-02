@@ -1,0 +1,30 @@
+{
+  "name": "datrixa-stats-video-platform",
+  "version": "1.0.0",
+  "description": "A platform to create animated bar chart videos from CSV data.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js"
+  },
+  "keywords": [
+    "dataviz",
+    "video",
+    "d3",
+    "express",
+    "firebase"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^11.11.1",
+    "firebase": "^10.7.1",
+    "multer": "^1.4.5-lts.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "busboy": "^1.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
